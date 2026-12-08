@@ -1,5 +1,0 @@
-Stage 3 — Student registration/login, bcrypt password hashing, JWT authentication and protected routes.
-
-These are reconstructed cumulative snapshots based on the completed uploaded project, not original chronological backups.
-
-Fix: Added the missing reusable Field component used by the login and registration forms.
