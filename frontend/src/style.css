@@ -7,3 +7,24 @@
 /* Stage 8: mobile navigation replacement for the hidden desktop sidebar */
 .mobile-bottom-nav{display:none}
 @media(max-width:650px){.mobile-bottom-nav{position:fixed;z-index:50;left:0;right:0;bottom:0;display:flex;justify-content:space-around;align-items:center;gap:4px;padding:9px 8px calc(9px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #e8edf4;box-shadow:0 -5px 18px rgba(30,45,75,.06)}.mobile-bottom-nav a,.mobile-bottom-nav button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:43px;border:0;background:transparent;color:#65728a;text-decoration:none;font:600 10px Manrope,Arial,sans-serif}.mobile-bottom-nav a.active{color:#3158c9}.mobile-bottom-nav button{cursor:pointer}.page-content{padding-bottom:92px}.main-area footer{padding-bottom:84px}}
+
+
+/* Test usability improvements: final-minute warning and submission confirmation */
+.timer.urgent{background:#fff0f0;border-color:#f4caca;color:#b42318}
+.timer.urgent b{color:#b42318}
+.timer-warning{display:flex;align-items:center;gap:9px;margin:0 0 14px;padding:11px 14px;border:1px solid #f3c5c5;border-radius:10px;background:#fff4f4;color:#a62b2b;font-size:12px;line-height:1.45}
+.timer-warning svg{flex:0 0 auto}
+.timer-warning b{font-weight:800}
+.confirm-backdrop{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:18px;background:rgba(18,29,52,.48);backdrop-filter:blur(3px)}
+.confirm-dialog{width:min(100%,430px);padding:26px;border-radius:18px;background:#fff;box-shadow:0 24px 70px rgba(20,35,65,.24);text-align:center}
+.confirm-icon{width:46px;height:46px;margin:0 auto 13px;display:grid;place-items:center;border-radius:14px;background:#eef2ff;color:#3158c9}
+.confirm-dialog h2{margin:0 0 8px;color:#26344e;font-size:20px}
+.confirm-dialog>p{margin:0 auto;max-width:340px;font-size:12px;line-height:1.6}
+.confirm-counts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0 12px}
+.confirm-counts>div{display:flex;flex-direction:column;gap:3px;padding:13px;border:1px solid #e9edf4;border-radius:11px;background:#fafbfe}
+.confirm-counts strong{font-size:22px;color:#263c77}
+.confirm-counts span{font-size:11px;color:#7b879a}
+.confirm-dialog .confirm-reminder{margin:0 auto 14px;color:#a65a24}
+.confirm-actions{display:flex;justify-content:center;gap:10px;margin-top:20px}
+.confirm-actions .btn{min-width:125px}
+@media(max-width:480px){.confirm-dialog{padding:22px 18px}.confirm-actions{flex-direction:column-reverse}.confirm-actions .btn{width:100%}}
