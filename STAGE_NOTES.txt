@@ -1,3 +1,3 @@
-Stage 1 — Project setup and initial MERN structure. Scaffold only; no app features yet.
+Stage 2 — Backend models, MongoDB connection and health/API foundation.
 
 These are reconstructed cumulative snapshots based on the completed uploaded project, not original chronological backups.
