@@ -87,7 +87,7 @@ Make sure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/mini-online-test-app.git
+git clone https://github.com/aniquasamar/QuickTest.git
 cd mini-online-test-app
 ```
 
@@ -130,7 +130,7 @@ npm run dev
 The backend API runs at:
 
 ```text
-http://localhost:5000
+http://localhost:8000
 ```
 
 Health check:
