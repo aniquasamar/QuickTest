@@ -28,3 +28,13 @@
 .confirm-actions{display:flex;justify-content:center;gap:10px;margin-top:20px}
 .confirm-actions .btn{min-width:125px}
 @media(max-width:480px){.confirm-dialog{padding:22px 18px}.confirm-actions{flex-direction:column-reverse}.confirm-actions .btn{width:100%}}
+
+
+/* Collapsible desktop navigation sidebar */
+.sidebar,.main-area{transition:margin-left .22s ease,width .22s ease,transform .22s ease}
+.sidebar-toggle{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;flex:0 0 36px;border:1px solid #e6eaf1;border-radius:9px;background:#fff;color:#53627a;cursor:pointer}
+.sidebar-toggle:hover{background:#f3f6fc;color:#3158c9;border-color:#d8e1f6}
+.topbar .sidebar-toggle{margin-right:auto}
+.app-shell.sidebar-hidden .sidebar{transform:translateX(-100%)}
+.app-shell.sidebar-hidden .main-area{margin-left:0}
+@media(max-width:650px){.sidebar-toggle{display:none}}
