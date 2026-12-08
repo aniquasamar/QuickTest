@@ -66,6 +66,15 @@ router.post('/:id/submit', asyncHandler(async (req, res) => {
   const result = await finalize(a);
   res.json({ result });
 }));
+router.get('/history/list', asyncHandler(async (req, res) => {
+  const attempts = await Attempt.find({ user: req.user._id, status: 'submitted' }).sort({ submittedAt: -1 }).select('startedAt submittedAt score rightCount wrongCount');
+  res.json({ attempts });
+}));
+router.get('/result/:id', asyncHandler(async (req, res) => {
+  const a = await Attempt.findOne({ _id: req.params.id, user: req.user._id, status: 'submitted' }).select('-answers -questions');
+  if (!a) return res.status(404).json({ message: 'Submitted result not found.' });
+  res.json({ result: { id: a._id, startedAt: a.startedAt, submittedAt: a.submittedAt, score: a.score, rightCount: a.rightCount, wrongCount: a.wrongCount, details: a.resultDetails } });
+}));
 async function finalize(attempt) {
   // Atomic claim: only one request can transition this attempt from in_progress to submitted.
   const claimed = await Attempt.findOneAndUpdate(
